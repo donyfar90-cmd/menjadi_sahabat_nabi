@@ -1,1 +1,43 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#14A394"/>
+    <stop offset=".55" stop-color="#0C776B"/>
+    <stop offset="1" stop-color="#064A43"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FCEBB4"/>
+    <stop offset=".5" stop-color="#F2CF7A"/>
+    <stop offset="1" stop-color="#D9A93F"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#FFE9A8" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/>
+  </radialGradient>
+</defs><rect width="512" height="512" rx="112" fill="url(#bg)"/><circle cx="420" cy="60" r="150" fill="#fff" opacity=".05"/><circle cx="60" cy="470" r="130" fill="#000" opacity=".08"/>
+<g id="symbol">
+  <!-- cahaya lembut di belakang -->
+  <circle cx="256" cy="256" r="150" fill="url(#glow)"/>
+  <!-- bulan sabit -->
+  <path d="M240.1 112.1 A70 70 0 1 0 299.6 211.3 A58 58 0 1 1 240.1 112.1Z" fill="url(#gold)"/>
+  <!-- bintang kecil -->
+  <path d="M300.0 158.0L304.2 173.8L318.4 165.6L310.2 179.8L326.0 184.0L310.2 188.2L318.4 202.4L304.2 194.2L300.0 210.0L295.8 194.2L281.6 202.4L289.8 188.2L274.0 184.0L289.8 179.8L281.6 165.6L295.8 173.8Z" fill="#FFF4D4"/>
+  <path d="M352.0 117.0L355.2 124.8L363.0 128.0L355.2 131.2L352.0 139.0L348.8 131.2L341.0 128.0L348.8 124.8Z" fill="#F7DC9A" opacity=".9"/>
+  <path d="M150.0 141.0L152.5 147.5L159.0 150.0L152.5 152.5L150.0 159.0L147.5 152.5L141.0 150.0L147.5 147.5Z" fill="#F7DC9A" opacity=".8"/>
+  <!-- buku terbuka: bayangan & sampul -->
+  <ellipse cx="256" cy="402" rx="126" ry="10" fill="#03302B" opacity=".35"/>
+  <path d="M256 330C228 306 176 300 136 312L136 384C176 372 228 378 256 402C284 378 336 372 376 384L376 312C336 300 284 306 256 330Z" fill="url(#gold)"/>
+  <!-- halaman kiri & kanan -->
+  <path d="M256 322C230 300 184 296 148 306L148 372C184 362 230 366 256 390Z" fill="#FFF8E6"/>
+  <path d="M256 322C282 300 328 296 364 306L364 372C328 362 282 366 256 390Z" fill="#F6E6BF"/>
+  <!-- garis tulisan -->
+  <g stroke="#0C776B" stroke-width="5" stroke-linecap="round" opacity=".55" fill="none">
+    <path d="M172 328C192 324 214 326 234 336"/>
+    <path d="M172 346C192 342 214 344 234 354"/>
+    <path d="M278 336C298 326 320 324 340 328"/>
+    <path d="M278 354C298 344 320 342 340 346"/>
+  </g>
+  <!-- hati kecil di tengah buku: simbol cinta -->
+  <path d="M256 366C246 358 240 352 240 345C240 340 244 337 248 337C252 337 255 339 256 342C257 339 260 337 264 337C268 337 272 340 272 345C272 352 266 358 256 366Z" fill="#E2574C"/>
+  <path d="M256 322L256 390" stroke="#C9A24D" stroke-width="3" opacity=".7"/>
+</g></svg>
