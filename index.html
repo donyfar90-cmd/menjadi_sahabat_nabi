@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c776b" />
+  <meta name="description" content="Perpustakaan kisah teladan Rasulullah untuk dibaca bersama keluarga." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+  <title>Sahabat Nabiku</title>
+</head>
+<body>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="app">
+    <header class="topbar">
+      <button class="brand" data-view="home" aria-label="Beranda"><span class="brand-mark">✦</span><span><b>Sahabat Nabiku</b><small>Belajar cinta melalui kisah</small></span></button>
+      <button id="themeBtn" class="icon-btn" aria-label="Ganti tema">☾</button>
+    </header>
+    <main>
+      <section id="homeView" class="view active">
+        <div class="hero">
+          <div class="hero-copy"><span class="eyebrow">PERPUSTAKAAN KELUARGA</span><h1>Yuk, kenali<br><em>Nabi kita!</em></h1><p>Kisah indah, pelajaran berharga, dibaca bersama orang tersayang.</p><button id="continueBtn" class="primary-btn">Lanjutkan membaca <span>→</span></button></div>
+          <div class="hero-art" aria-hidden="true"><div class="moon"></div><div class="dome"></div><div class="mosque-line"></div><div class="star s1">✦</div><div class="star s2">✧</div><div class="star s3">✦</div></div>
+        </div>
+        <div class="welcome-row"><div><span class="eyebrow">LANGKAH KECIL SETIAP HARI</span><h2>Perjalanan membaca</h2></div><div class="streak">🌱 <b id="streakText">Mulai hari ini</b></div></div>
+        <div class="progress-card"><div class="progress-head"><span>Progres buku</span><b id="progressLabel">0%</b></div><div class="progress-track"><span id="progressBar"></span></div><div class="progress-foot"><span id="pageLabel">Belum mulai membaca</span><span>Pelan-pelan, yang penting rutin.</span></div></div>
+        <div id="bookmarkSection" hidden><div class="section-heading"><div><span class="eyebrow">TERSIMPAN</span><h2>Penanda halaman</h2></div></div><div id="bookmarkList" class="chips"></div></div>
+        <div class="section-heading"><div><span class="eyebrow">MULAI DARI SINI</span><h2>Bacaan pilihan</h2></div><button class="text-btn" data-view="library">Lihat daftar →</button></div>
+        <article class="feature-card"><div class="feature-art"><span class="feature-badge">KISAH 01</span><div class="lantern">☾</div><div class="feature-skyline">✦　⌂　☾</div></div><div class="feature-info"><span class="tag">Kisah persahabatan</span><h3>Pelukan Hangat dari Manusia Terindah</h3><p>Kisah Zahir bin Haram tentang kasih sayang dan kemuliaan hati.</p><button id="readFeature" class="secondary-btn">Baca kisah ini <span>→</span></button></div></article>
+        <div class="section-heading"><div><span class="eyebrow">KEBIASAAN BAIK</span><h2>Target harian</h2></div></div>
+        <div class="daily-card"><div class="daily-icon">📖</div><div class="daily-copy"><b>Satu kisah, satu pelajaran</b><p>Sediakan waktu 10 menit untuk membaca bersama keluarga.</p></div><label class="switch"><input id="dailyDone" type="checkbox"><span></span></label></div>
+        <p class="copyright-note">Buku digital digunakan sesuai izin dan ketentuan hak cipta pemilik karya.</p>
+      </section>
+      <section id="libraryView" class="view">
+        <div class="page-intro"><span class="eyebrow">KOLEKSI BACAAN</span><h1>Daftar kisah</h1><p>Pilih kisah yang ingin dibaca. 15 kisah lengkap, 237 halaman.</p></div>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari judul kisah..." /></div>
+        <div id="chapterList" class="chapter-list"></div>
+              </section>
+      <section id="readerView" class="view reader-view">
+        <div class="reader-top"><button id="backLibrary" class="back-btn">← <span>Daftar kisah</span></button><span id="readerTitle" class="reader-title">Membaca</span><button id="bookmarkBtn" class="icon-btn" aria-label="Simpan penanda">☆</button></div>
+        <div class="reader-tools"><button id="prevPage" class="tool-btn">‹ Sebelumnya</button><span id="pageCounter">Halaman 1 / 28</span><button id="nextPage" class="tool-btn">Berikutnya ›</button></div>
+        <div class="paper-wrap" id="paperWrap"><canvas id="pdfCanvas"></canvas><div id="pdfLoading">Menyiapkan halaman bacaan…</div></div>
+        <div class="reader-bottom"><button id="speakBtn" class="secondary-btn">🔊 Bacakan kisah</button><button id="voiceBtn" class="tool-btn">Pilih suara</button><button id="rateBtn" class="tool-btn">Kecepatan 0.85×</button><button id="zoomBtn" class="tool-btn">Perbesar</button></div>
+        <p class="reader-tip">Geser ke kiri/kanan untuk ganti halaman. Tips: Ayah atau Ibu dapat membacakan kisah ini sebelum anak tidur.</p>
+      </section>
+      <section id="aboutView" class="view"><div class="page-intro"><span class="eyebrow">TENTANG APLIKASI</span><h1>Sahabat Nabiku</h1><p>Ruang sederhana untuk membangun kebiasaan membaca kisah teladan bersama keluarga.</p></div><div class="about-card"><h3>Terinspirasi dari buku</h3><p><b>Agar Anak Kita Mencintai Nabinya</b><br>Dzul Fahmi Kasto · Kenali Nabimu</p><p>Pengantar buku mengajak orang tua membacakan satu kisah setiap hari, khususnya menjelang anak-anak terlelap. Aplikasi ini mempertahankan semangat membaca bersama tersebut.</p></div><div class="preview-warning"><b>Penting tentang hak cipta</b><p>PDF menyatakan bahwa isi, narasi, dan desain dilindungi hak cipta serta melarang penyebarluasan atau penggunaan komersial tanpa izin tertulis tim kenalinabimu.id. Untuk menerbitkan aplikasi secara umum, mintalah izin tertulis terlebih dahulu.</p></div></section>
+    </main>
+    <nav class="bottom-nav"><button class="nav-item selected" data-view="home"><span>⌂</span>Beranda</button><button class="nav-item" data-view="library"><span>▤</span>Kisah</button><button class="nav-item" data-view="about"><span>♡</span>Tentang</button></nav>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

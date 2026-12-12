@@ -1,0 +1,6 @@
+{
+  "appId": "id.sahabatnabiku.app",
+  "appName": "Sahabat Nabiku",
+  "webDir": "dist",
+  "server": {"androidScheme": "https"}
+}
