@@ -36,3 +36,8 @@ npm run dev
 
 ## Mengganti PDF
 Ganti `www/buku-1.pdf` dan `www/buku-2.pdf`, lalu sesuaikan `PARTS` dan `chapters` di `src/main.js`.
+
+## Dokumentasi proyek dan panduan AI
+- [Aturan kerja AI](AGENTS.md)
+- [Peta dokumentasi](CATATAN-UTAMA.md)
+- [Status terkini](catatan/01-status-terkini.md)
